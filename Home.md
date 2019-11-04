@@ -24,7 +24,7 @@ Autumn 2019 <br/>
 
 ### 2.0 Research questions
 &emsp;&emsp;**RQ: #1** Where are hate crimes happening most in America? Which ones are most prevalent?   
-&emsp;&emsp;**RQ: #2** How reliably is hate crime data collected and reported to the FBI by local law enforcement &emsp;&emsp;agencies?  
+&emsp;&emsp;**RQ: #2** How reliably is hate crime data collected and reported to the FBI by local law enforcement agencies?  
 
 ### 3.0 Possible data sets
 &emsp;&emsp;**Data set #1:** [FBI 2017 Hate Crime Data in U.S.](https://ucr.fbi.gov/hate-crime/2017/tables/table-13.xls/view)<br/>
@@ -60,5 +60,5 @@ d) Commitment on feedback and work breakdown:<br/>
 [2] Noelle, M. (2002). The ripple effect of the Matthew Shepard murder: Impact on the assumptive worlds of members of the targeted group. American Behavioral Scientist, 46, 27-50. doi:10.1177/0002764202046001004  
 [3] Schwencke, Ken. “Why America Fails at Gathering Hate Crime Statistics.” ProPublica, 9 Mar. 2019, https://www.propublica.org/article/why-america-fails-at-gathering-hate-crime-statistics.  
 [4] Schwencke, Ken, and Hannah Fresques. “This Is Where Hate Crimes Don't Get Reported.” ProPublica, 17 Nov. 2017, https://projects.propublica.org/graphics/hatecrime-map.  
-[5] Shanmugasundaram, Swathi. “Hate Crimes, Explained.” Southern Poverty Law Center, 15 Apr. 2018, https://www.splcenter.org/20180415/hate-crimes-explained. <br/>  
+[5] Shanmugasundaram, Swathi. “Hate Crimes, Explained.” Southern Poverty Law Center, 15 Apr. 2018, https://www.splcenter.org/20180415/hate-crimes-explained.    
 [6] Carmen Best. "Bias/Hate Crime Data" Seattle Police Department, 2019. http://www.seattle.gov/police/information-and-data/bias-crime-unit/bias-crime-dashboard
