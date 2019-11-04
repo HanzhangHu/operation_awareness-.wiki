@@ -8,9 +8,9 @@ University of Washington <br/>
 Autumn 2019 <br/>
 ### 1.0 Introduction
 &emsp;&emsp;**1.1 *Problem situation.***   
-&emsp;&emsp;**1.2 *What is the problem?*** <br/>
+&emsp;&emsp;**1.2 *What is the problem?***  
 Hate crime statistics are being severely underreported therefore the FBI’s hate crime data significantly underestimates the extent of the problem. Crime statistics are important to see where more or fewer resources may be needed and to understand what is happening in our communities. Keeping track of specific types of crime, like bias-motivated crimes, is especially important to this understanding of not just our communities, but also our country as a whole.    
-&emsp;&emsp;**1.3 *Why does it matter?*** <br/>
+&emsp;&emsp;**1.3 *Why does it matter?***  
 Hate crime is characterized by violent actions that are bias-motivated including but not limited to one’s race, gender, sexual orientation, political belief, disability, or religion (FBI). There is strong evidence suggesting that many police departments do not report bias-motivated crimes to the FBI and therefore statistically, it creates the illusion that a small number of hate crimes had been committed. The impact of hate-crime on victims and the victim’s family is devastating. It disrupts their psychological well-being and creates distress, also sends a message that these people are unwelcome and unsafe in the community (Noelle, 2002).    
 &emsp;&emsp;**1.4 *How will it be addressed?***  
 
