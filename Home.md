@@ -31,11 +31,13 @@ Autumn 2019 <br/>
 &emsp;&emsp;**Data set #2:** [Crime data with related statistics in U.S.](https://github.com/fivethirtyeight/data/tree/master/hate-crimes)<br/>
 &emsp;&emsp;**Data set #3:** [Monthly hate crime data in Seattle.](http://www.seattle.gov/police/information-and-data/bias-crime-unit/bias-crime-dashboard)<br/>
 
-### 4.0 Information Visualizations<br/>
-<img src ="https://github.com/HanzhangHu/operation_awareness-/blob/master/visualizations/US_map.jpg" width="500px" div align=center /><br/>
-_Figure 1_ shows a map of the United States and where hate crimes are not being reported (Source: FBI)[1]
-<img src ="https://github.com/HanzhangHu/operation_awareness-/blob/master/visualizations/interactive_seattle.jpeg" width="500px"  height="400px"/><br/>
-_Figure 2_ has an interactive map and graph showing the prevalence of different types of hate crimes in and around Seattle.(Source: Seattle Police Department)[6]
+### 4.0 Information Visualizations  
+We purpose using visualizations similar to the ones below. Figure 1 shows a map of the United States and where hate crimes are not being reported, and Figure 2 has an interactive map and graph showing the prevalence of different types of hate crimes in and around Seattle.  
+<br/>  
+<img src ="https://github.com/HanzhangHu/operation_awareness-/blob/master/visualizations/US_map.png" alt="a map of the United States and where hate crimes are not being reported" width="500px" div align=center /><br/>
+_Figure 1_ shows a map of the United States and where hate crimes are not being reported. [4]
+<img src ="https://github.com/HanzhangHu/operation_awareness-/blob/master/visualizations/interactive_seattle.png" alt="an interactive map and graph showing the prevalence of different types of hate crimes in and around Seattle" width="500px"  height="400px"/><br/>
+_Figure 2_ has an interactive map and graph showing the prevalence of different types of hate crimes in and around Seattle. [6]
 
 ### 5.0 Team Coordination<br/>
 a) Weekly time:<br/> 
@@ -44,7 +46,7 @@ a) Weekly time:<br/>
 b) Individual goals:<br/>
 >Hanzhang: My individual goal will focus on the whole project and maybe pay more attention to the coding part (though I'm not good at coding, I'll try my best and make some progress).<br/>
 Nyamsuren: My individual goals with this project include improving my team-building skills, coding skills, and critical thinking skills. My role is to be responsible, transparent, and flexible as I can to complete this project successfully. <br/>
-Suad: My individual goals is to improve and practice more on my coding skills, more specifically learning how to code as a team. My role for the group project will be researching and fact checking our data for the project to ensure what we are presenting is as accurate as it can be.<br/>
+Suad: My individual goals are to improve and practice more on my coding skills, more specifically learning how to code as a team. My role for the group project will be researching and fact-checking our data for the project to ensure what we are presenting is as accurate as it can be.<br/>
 Courtney: My individual goals for this project are to improve my research and coding skills, and to get better at working with a group. My role will largely be analyzing the FBI crime statistics data and looking into the prevalence of underreporting.<br/>
 
 c) Commitment on communicate:<br/>
