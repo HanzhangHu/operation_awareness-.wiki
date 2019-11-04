@@ -1,4 +1,5 @@
-US Hate-Crime Reportings <br/>
+## Project Proposal
+### US Hate-Crime Reportings <br/>
 Code name: Operation_awareness <br/>
 Team member: Suad Ibrahim, Hanzhang Hu, Courtney Miller, Nyamsuren Delger<br/>
 
