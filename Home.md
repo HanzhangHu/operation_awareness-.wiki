@@ -19,6 +19,13 @@ Autumn 2019 <br/>
 ### 4.0 Information Visualizations
 We purpose using visualizations similar to the ones below. Figure 1 shows a map of the United States and where hate crimes are not being reported, and Figure 2 has an interactive map and graph showing the prevalence of different types of hate crimes in and around Seattle.   
 ### 5.0 Team Coordination
+a) In our group, the meeting time for us is on Thursday 5:00 p.m. - 7:00 p.m.
+b) Hanzhang: my individual goal will focus on the whole project and maybe pay more attention to the coding part (though I'm not good at coding, I'll try my best and make some progress).
+Nyamsuren:  My individual goals with this project include improving my team-building skills, coding skills, and critical thinking skills. My role is to be responsible, transparent, and flexible as I can to complete this project successfully. 
+Suad:
+Courtney: My individual goals for this project are to improve my research and coding skills, and to get better at working with a group. My role will largely be analyzing the FBI crime statistics data and looking into the prevalence of underreporting.
+c) Our group will meet together weekly to discuss the project. We also have a message group and a shared google doc, and we can update new information or new ideas through the message group and the doc.
+d) We will meet once a week so that we can give feedback and communicate about any challenges we run into.  If we run into challenges, we will first focus on the problem together and try our best to fix it, and if we can't do it by ourselves, we will go to the office hours and communicate the problem with our TA immediately.
 ### 6.0 References
 [1] “Hate Crimes.” FBI, FBI, 3 May 2016, https://www.fbi.gov/investigate/civil-rights/hate-crimes.  
 [2] Noelle, M. (2002). The ripple effect of the Matthew Shepard murder: Impact on the assumptive worlds of members of the targeted group. American Behavioral Scientist, 46, 27-50. doi:10.1177/0002764202046001004  
