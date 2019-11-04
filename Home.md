@@ -34,7 +34,7 @@ Autumn 2019 <br/>
 ### 4.0 Information Visualizations  
 We purpose using visualizations similar to the ones below. Figure 1 shows a map of the United States and where hate crimes are not being reported, and Figure 2 has an interactive map and graph showing the prevalence of different types of hate crimes in and around Seattle.  
 <br/>  
-<img src ="https://github.com/HanzhangHu/operation_awareness-/blob/master/visualizations/US_map.png" alt="a map of the United States and where hate crimes are not being reported" width="500px" div align=center /><br/>
+<img src ="https://github.com/HanzhangHu/operation_awareness-/blob/master/visualizations/US_map.png" alt="a map of the United States and where hate crimes are not being reported" width="500px"/><br/>
 _Figure 1_ shows a map of the United States and where hate crimes are not being reported. (Source: ProPublica)[4]<br/>
 <img src ="https://github.com/HanzhangHu/operation_awareness-/blob/master/visualizations/interactive_seattle.png" alt="an interactive map and graph showing the prevalence of different types of hate crimes in and around Seattle" width="500px"  height="400px"/><br/>
 _Figure 2_ has an interactive map and graph showing the prevalence of different types of hate crimes in and around Seattle. (Source: Seattle Police Department)[6]
