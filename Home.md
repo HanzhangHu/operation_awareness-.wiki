@@ -32,9 +32,10 @@ Autumn 2019 <br/>
 &emsp;&emsp;**Data set #3:** [Monthly hate crime data in Seattle.](http://www.seattle.gov/police/information-and-data/bias-crime-unit/bias-crime-dashboard)<br/>
 
 ### 4.0 Information Visualizations<br/>
-![hi](<img src ="https://github.com/HanzhangHu/operation_awareness-/blob/master/visualizations/US_map.jpg" width="400px"/>)
-<img src ="https://github.com/HanzhangHu/operation_awareness-/blob/master/visualizations/interactive_seattle.jpeg" width="400px"  height="300px"/>
-We purpose using visualizations similar to the ones below. Figure 1 shows a map of the United States and where hate crimes are not being reported, and Figure 2 has an interactive map and graph showing the prevalence of different types of hate crimes in and around Seattle.   
+<img src ="https://github.com/HanzhangHu/operation_awareness-/blob/master/visualizations/US_map.jpg" width="500px" div align=center /><br/>
+_Figure 1_ shows a map of the United States and where hate crimes are not being reported (Source: FBI)[1]
+<img src ="https://github.com/HanzhangHu/operation_awareness-/blob/master/visualizations/interactive_seattle.jpeg" width="500px"  height="400px"/><br/>
+_Figure 2_ has an interactive map and graph showing the prevalence of different types of hate crimes in and around Seattle.(Source: Seattle Police Department)[6]
 
 ### 5.0 Team Coordination<br/>
 a) Weekly time:<br/> 
@@ -58,3 +59,4 @@ d) Commitment on feedback and work breakdown:<br/>
 [3] Schwencke, Ken. “Why America Fails at Gathering Hate Crime Statistics.” ProPublica, 9 Mar. 2019, https://www.propublica.org/article/why-america-fails-at-gathering-hate-crime-statistics.  
 [4] Schwencke, Ken, and Hannah Fresques. “This Is Where Hate Crimes Don't Get Reported.” ProPublica, 17 Nov. 2017, https://projects.propublica.org/graphics/hatecrime-map.  
 [5] Shanmugasundaram, Swathi. “Hate Crimes, Explained.” Southern Poverty Law Center, 15 Apr. 2018, https://www.splcenter.org/20180415/hate-crimes-explained.
+[6] Carmen Best. "Bias/Hate Crime Data" Seattle Police Department, 2019. http://www.seattle.gov/police/information-and-data/bias-crime-unit/bias-crime-dashboard
