@@ -1,6 +1,5 @@
-`hi`Welcome to the operation_awareness- wiki! <br/>
-# US Hate-Crime Reportings <br/>
-## Code name: Operation_awareness <br/>
+## US Hate-Crime Reportings <br/>
+Code name: Operation_awareness <br/>
 Suad Ibrahim, Hanzhang Hu, Courtney Miller, Nyamsuren Delger<br/>
 
 Info-201: Technical Foundations of Informatics <br/>
