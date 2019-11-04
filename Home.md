@@ -24,7 +24,7 @@ Autumn 2019 <br/>
 
 ### 2.0 Research questions
 &emsp;&emsp;**RQ: #1** Where are hate crimes happening most in America? Which ones are most prevalent?   
-&emsp;&emsp;**RQ: #2** How reliably is hate crime data collected and reported to the FBI by local law enforcement agencies?  
+&emsp;&emsp;**RQ: #2** How reliably is hate crime data collected and reported to the FBI by local law enforcement agencies?    
 
 ### 3.0 Possible data sets
 &emsp;&emsp;**Data set #1:** [FBI 2017 Hate Crime Data in U.S.](https://ucr.fbi.gov/hate-crime/2017/tables/table-13.xls/view)<br/>
