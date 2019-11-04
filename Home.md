@@ -32,8 +32,8 @@ Autumn 2019 <br/>
 &emsp;&emsp;**Data set #3:** [Monthly hate crime data in Seattle.](http://www.seattle.gov/police/information-and-data/bias-crime-unit/bias-crime-dashboard)<br/>
 
 ### 4.0 Information Visualizations<br/>
-<img src ="https://github.com/HanzhangHu/operation_awareness-/blob/master/visualizations/US_map.jpg" width="400px"  />
-<img src ="https://github.com/HanzhangHu/operation_awareness-/blob/master/visualizations/interactive_seattle.jpeg" width="400px"  />
+![hi](<img src ="https://github.com/HanzhangHu/operation_awareness-/blob/master/visualizations/US_map.jpg" width="400px"/>)
+<img src ="https://github.com/HanzhangHu/operation_awareness-/blob/master/visualizations/interactive_seattle.jpeg" width="400px"  height="300px"/>
 We purpose using visualizations similar to the ones below. Figure 1 shows a map of the United States and where hate crimes are not being reported, and Figure 2 has an interactive map and graph showing the prevalence of different types of hate crimes in and around Seattle.   
 
 ### 5.0 Team Coordination<br/>
