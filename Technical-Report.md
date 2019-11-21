@@ -32,7 +32,7 @@ Autumn 2019<br>
 | 3 | It is on github | From the website of Seattle Police department, which is a sub-page of Seattle government's website |
 | 4 | Fifty state names. | Specific bias type for each hate crime in Seattle, 2018. |
 | 5 | Each observation have variables like median household income, Trump voters rate, average crime rate, high school graduation rate, etc., | Type, date, number of incidents, location, etc. |
-| 6 | I could not obtain the information about it | The data set used in my project is a sub-set of a large data set. The sub-set is the data of hate crimes in Seattle that happened in 2018, and the whole data set is the data of hate crimes in Seattle that happened from 2012 to the current month of 2019.  |
+| 6 | I could not obtain the information about it | The data set used in my project is a sub-set of a large data set. The sub data set is the data of hate crimes in Seattle that happened in 2018, and the whole data set is the data of hate crimes in Seattle that happened from 2012 to the current month of 2019.  |
 | 7 | I could not obtain the information about it | People who had been in a hate crime. The type of the hate crimes happened on them were recorded.|
 
 ### 4.0 Information Visualizations  
@@ -50,6 +50,9 @@ Autumn 2019<br>
 #### Acknowledgements 
 We want to thank every TA especially our TA Andrey and Professor Hendry for helping us. Supporting us when two of our members dropped the class.
 
+#### References
+[1] naomi
+[2] Carmen Best. "Bias/Hate Crime Data" Seattle Police Department, 2018. http://www.seattle.gov/police/information-and-data/bias-crime-unit/bias-crime-dashboard
 #### Appendix 1: Data Dictionary
 
 | Variable name | Description | Data type | Measurement type |
@@ -58,9 +61,10 @@ We want to thank every TA especially our TA Andrey and Professor Hendry for help
 | `average_hatecrimes_per_100K_fbi` | Average of hate crime from 2010 to 2015 | Continuous | Economics or Survey Research |
 | `share_voters_voted_trump` | The percentage of voters voted for Trump in each state | Discrete | Economics |
 | `median_household_income` | The median of average income in each state | Numeric | Economics or Survey Research |
+|||||
 #### Appendix 2: Reflections
 `Nyamsuren Delger` - I personally found that finding the right datasets was challenging but the hardest part was to answer our questions based on the dayasets we had found. Depending on the data we have the questions changed in order to get more meaningful or interesting highlights. Lastly, having supportive, understanding and diligent team member is the best. 
-
+`Hanzhang Hu` - 
 
 #### Appendix 3: Use of Envisioning Cards
 
