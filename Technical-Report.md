@@ -27,13 +27,13 @@ Autumn 2019<br>
 ### 3.0 The data sets
 | # | hate_crimes.csv | |
 | --- | --- | --- |
-| 1 | | |
-| 2 | | |
-| 3 | it is on github | |
-| 4 |  | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
+| 1 | https://data.fivethirtyeight.com/ Unfortunately the creators of this data set did not explain the reason doing it. But it was found that low median income was related to higher hate crime rate. This person collected the data from the FBI, Kaiser Family Foundation, Census Bureau, and United States Election Projects | |
+| 2 | To find the relation between low median income and average hate crime rate. | |
+| 3 | It is on github | |
+| 4 | Fifty state names. | |
+| 5 | Each observation have variables like median household income, Trump voters rate, average crime rate, high school graduation rate, etc., | |
+| 6 | I could not obtain the information about it | |
+| 7 | I could not obtain the information about it | |
 
 ### 4.0 Information Visualizations  
 ### 5.0 Technical description of Shiny application 
