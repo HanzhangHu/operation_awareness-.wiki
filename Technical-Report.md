@@ -49,9 +49,8 @@ Autumn 2019<br>
 We want to thank every TA especially our TA Andrey and Professor Hendry for helping us. Supporting us when two of our members dropped the class.
 
 #### Appendix 1: Data Dictionary
-
-***
-
+/***
+|_Variable name_|_Description_|_Data type_|_Measurement type_|
 #### Appendix 2: Reflections
 
 #### Appendix 3: Use of Envisioning Cards
