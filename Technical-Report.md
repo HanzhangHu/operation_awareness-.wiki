@@ -24,6 +24,7 @@ Autumn 2019<br>
 ### 2.0 Research questions
 >1) Examine if there is correlation between average crime rate and Trump voters, average crime rate and average income by each state? 
 >2) Find data for different types of hate crimes happened in Seattle for each month in 2018. And find which type of hate crimes had the highest frequency. 
+
 ### 3.0 The data sets
 | # | hate_crimes.csv | hate_crimes_Seattle.csv | 
 | --- | --- | --- |
@@ -36,18 +37,18 @@ Autumn 2019<br>
 | 7 | I could not obtain the information about it | People who had been in a hate crime. The type of the hate crimes happened on them were recorded.|
 
 ### 4.0 Information Visualizations  
-We used bar charts to see which type of category had the highest rate in which month. You can choose a month from the dropbox and the bar graph reacts to it accordingly.
+We used a bar chart to see which type of category had the highest rate in which month. You can choose a month from the dropbox and the bar graph reacts accordingly.
 
 ### 5.0 Technical description of Shiny application 
 1) The data sets were loaded using _read.csv_ function. 
 2) The following libraries were used for P2 _ggplot2_, _shiny_, _leaflet_ and _dplyr_.
-3) We have our server.R ui.R in a file called 'HateCrime', and all the datasets in a file 'data'. We also created '.gitignore' file to hide all the useless files.   
-4) Using the hate_crimes.csv file, we wanted to know if hate crime rate in each state is related to how many percent voted for the President Trump? Also, we would like to see whether the average amount of income is related to average hate crime. 
+3) We have our app.R under the repo, and all the datasets in a file called 'data'.
+4) hate_crimes_Seattle.csv file was used to look at the rate of different categories of bias-motivated crimes in different month in Seattle, 2018. Using the hate_crimes.csv file, we wanted to know if hate crime rate in each state is related to how many percent voted for the President Trump? Also, we would like to see whether the average amount of income is related to average hate crime. 
 
 ### 6.0 Conclusion
-1)  The strength is we were lucky to work on the data would answer our questions. The source of the data is legitimate is also one strength. 
+1)  The strength is we were lucky to work on the data would answer our questions. The sources of the datasets are credible is also one of the strengths for us. 
 2) It was actually shocking that Seattle was one of the city that has the highest hate crime rate. 
-3) If there is datasets on works that has been done to reduce average hate crime. It would be essential to evaluate the effectiveness of the works. If so implement that certain work/program in different location where the highest rate of crime is occurring. 
+3) If there is datasets about programs that has been done to reduce average hate crime. It would be essential to evaluate the effectiveness of the works. If found to have positive influence then implement the programs in different locations where the highest rate of crime is occurring. 
 
 #### Acknowledgements 
 We want to thank every TA especially our TA Andrey and Professor Hendry for helping us. Supporting us when two of our members dropped the class.
@@ -55,6 +56,7 @@ We want to thank every TA especially our TA Andrey and Professor Hendry for help
 #### References
 [1] FiveThirtyEight. https://github.com/fivethirtyeight/data/tree/master/hate-crimes <br>
 [2] Carmen Best. "Bias/Hate Crime Data" Seattle Police Department, 2018. http://www.seattle.gov/police/information-and-data/bias-crime-unit/bias-crime-dashboard
+
 #### Appendix 1: Data Dictionary
 
 | Variable name | Description | Data type | Measurement type |
