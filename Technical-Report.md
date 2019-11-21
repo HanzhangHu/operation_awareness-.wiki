@@ -22,7 +22,7 @@ Autumn 2019<br>
 >With our project, we hope to use our data visualizations and statistics we collected to highlight the average hate crime rate in each state with their possible underlying reasons. Using our visualizations, we can pinpoint what type or category of hate crime is happening the most in Seattle area. Also which city/region in Seattle has the highest hate crime rate? 
 
 ### 2.0 Research questions
-1) 
+>1) Find data for different types of hate crimes happened in Seattle for each month in 2018. And find which type of hate crimes had the highest frequency.
 2) Examine if there is correlation between average crime rate and Trump voters, average crime rate and average income by each state?  
 ### 3.0 The data sets
 | # | hate_crimes.csv | |
