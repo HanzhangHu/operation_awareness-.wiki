@@ -25,7 +25,7 @@ Autumn 2019<br>
 >1) Examine if there is correlation between average crime rate and Trump voters, average crime rate and average income by each state? 
 >2) Find data for different types of hate crimes happened in Seattle for each month in 2018. And find which type of hate crimes had the highest frequency. 
 ### 3.0 The data sets
-| # | hate_crimes.csv | |
+| # | hate_crimes.csv | | hate_crimes_Seattle.csv |
 | --- | --- | --- |
 | 1 | https://data.fivethirtyeight.com/ Unfortunately the creators of this data set did not explain the reason doing it. But it was found that low median income was related to higher hate crime rate. This person collected the data from the FBI, Kaiser Family Foundation, Census Bureau, and United States Election Projects | |
 | 2 | To find the relation between low median income and average hate crime rate. | |
