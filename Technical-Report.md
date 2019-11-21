@@ -25,13 +25,15 @@ Autumn 2019<br>
 1) 
 2) Examine if there is correlation between average crime rate and Trump voters, average crime rate and average income by each state?  
 ### 3.0 The data sets
-1)
-2)
-3)
-4)
-5)
-6)
-7)
+| # | hate_crimes.csv | |
+| --- | --- | --- |
+| 1 | | |
+| 2 | | |
+| 3 | it is on github | |
+| 4 |  | |
+| 5 | | |
+| 6 | | |
+| 7 | | |
 
 ### 4.0 Information Visualizations  
 ### 5.0 Technical description of Shiny application 
