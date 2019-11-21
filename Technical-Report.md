@@ -27,7 +27,7 @@ Autumn 2019<br>
 ### 3.0 The data sets
 | # | hate_crimes.csv | hate_crimes_Seattle.csv | 
 | --- | --- | --- |
-| 1 | https://data.fivethirtyeight.com/ Unfortunately the creators of this data set did not explain the reason doing it. But it was found that low median income was related to higher hate crime rate. This person collected the data from the FBI, Kaiser Family Foundation, Census Bureau, and United States Election Projects | [Monthly hate crime data in Seattle]https://www.seattle.gov/police/information-and-data/bias-crime-unit/bias-crime-dashboard Seattle Police Department created this data set. |
+| 1 | https://data.fivethirtyeight.com/ Unfortunately the creators of this data set did not explain the reason doing it. But it was found that low median income was related to higher hate crime rate. This person collected the data from the FBI, Kaiser Family Foundation, Census Bureau, and United States Election Projects | [Monthly hate crime data in Seattle](https://www.seattle.gov/police/information-and-data/bias-crime-unit/bias-crime-dashboard) Seattle Police Department created this data set. |
 | 2 | To find the relation between low median income and average hate crime rate. | This data is provided to the Federal Bureau of Investigation, which maintains bias crime statistics, and is shared with the Mayor's Office and the Seattle City Council. |
 | 3 | It is on github | From the website of Seattle Police department, which is a sub-page of Seattle government's website |
 | 4 | Fifty state names. | Specific bias type for each hate crime in Seattle, 2018. |
