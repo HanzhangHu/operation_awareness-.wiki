@@ -27,13 +27,13 @@ Autumn 2019<br>
 ### 3.0 The data sets
 | # | hate_crimes.csv | hate_crimes_Seattle.csv | 
 | --- | --- | --- |
-| 1 | https://data.fivethirtyeight.com/ Unfortunately the creators of this data set did not explain the reason doing it. But it was found that low median income was related to higher hate crime rate. This person collected the data from the FBI, Kaiser Family Foundation, Census Bureau, and United States Election Projects | |
-| 2 | To find the relation between low median income and average hate crime rate. | |
-| 3 | It is on github | From the Seattle Police department, which is a sub-page of Seattle government's website |
-| 4 | Fifty state names. | |
-| 5 | Each observation have variables like median household income, Trump voters rate, average crime rate, high school graduation rate, etc., | |
+| 1 | https://data.fivethirtyeight.com/ Unfortunately the creators of this data set did not explain the reason doing it. But it was found that low median income was related to higher hate crime rate. This person collected the data from the FBI, Kaiser Family Foundation, Census Bureau, and United States Election Projects | [Monthly hate crime data in Seattle]https://www.seattle.gov/police/information-and-data/bias-crime-unit/bias-crime-dashboard Seattle Police Department created this data set. |
+| 2 | To find the relation between low median income and average hate crime rate. | This data is provided to the Federal Bureau of Investigation, which maintains bias crime statistics, and is shared with the Mayor's Office and the Seattle City Council. |
+| 3 | It is on github | From the website of Seattle Police department, which is a sub-page of Seattle government's website |
+| 4 | Fifty state names. | Specific bias type for each hate crime in Seattle, 2018. |
+| 5 | Each observation have variables like median household income, Trump voters rate, average crime rate, high school graduation rate, etc., | Type, date, number of incidents, location, etc. |
 | 6 | I could not obtain the information about it | The data set used in my project is a sub-set of a large data set. The sub-set is the data of hate crimes in Seattle that happened in 2018, and the whole data set is the data of hate crimes in Seattle that happened from 2012 to the current month of 2019.  |
-| 7 | I could not obtain the information about it | |
+| 7 | I could not obtain the information about it | People who had been in a hate crime. The type of the hate crimes happened on them were recorded.|
 
 ### 4.0 Information Visualizations  
 ### 5.0 Technical description of Shiny application 
