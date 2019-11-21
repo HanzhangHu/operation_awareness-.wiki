@@ -36,6 +36,8 @@ Autumn 2019<br>
 | 7 | I could not obtain the information about it | People who had been in a hate crime. The type of the hate crimes happened on them were recorded.|
 
 ### 4.0 Information Visualizations  
+We used bar charts to see which type of category had the highest rate in which month. You can choose a month from the dropbox and the bar graph reacts to it accordingly.
+
 ### 5.0 Technical description of Shiny application 
 1) The data sets were loaded using _read.csv_ function. 
 2) The following libraries were used for P2 _ggplot2_, _shiny_, _leaflet_ and _dplyr_.
@@ -51,7 +53,7 @@ Autumn 2019<br>
 We want to thank every TA especially our TA Andrey and Professor Hendry for helping us. Supporting us when two of our members dropped the class.
 
 #### References
-[1] naomi <br>
+[1] FiveThirtyEight. https://github.com/fivethirtyeight/data/tree/master/hate-crimes <br>
 [2] Carmen Best. "Bias/Hate Crime Data" Seattle Police Department, 2018. http://www.seattle.gov/police/information-and-data/bias-crime-unit/bias-crime-dashboard
 #### Appendix 1: Data Dictionary
 
