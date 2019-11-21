@@ -29,10 +29,10 @@ Autumn 2019<br>
 | --- | --- | --- |
 | 1 | https://data.fivethirtyeight.com/ Unfortunately the creators of this data set did not explain the reason doing it. But it was found that low median income was related to higher hate crime rate. This person collected the data from the FBI, Kaiser Family Foundation, Census Bureau, and United States Election Projects | |
 | 2 | To find the relation between low median income and average hate crime rate. | |
-| 3 | It is on github | |
+| 3 | It is on github | From the Seattle Police department, which is a sub-page of Seattle government's website |
 | 4 | Fifty state names. | |
 | 5 | Each observation have variables like median household income, Trump voters rate, average crime rate, high school graduation rate, etc., | |
-| 6 | I could not obtain the information about it | |
+| 6 | I could not obtain the information about it | The data set used in my project is a sub-set of a large data set. The sub-set is the data of hate crimes in Seattle that happened in 2018, and the whole data set is the data of hate crimes in Seattle that happened from 2012 to the current month of 2019.  |
 | 7 | I could not obtain the information about it | |
 
 ### 4.0 Information Visualizations  
