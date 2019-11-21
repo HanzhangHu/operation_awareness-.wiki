@@ -46,6 +46,12 @@ Autumn 2019<br>
 3) If there is datasets on works that has been done to reduce average hate crime. It would be essential to evaluate the effectiveness of the works. If so implement that certain work/program in different location where the highest rate of crime is occurring. 
 
 #### Acknowledgements 
-We want to thank every TA and Profesor Hendry for helping us.
+We want to thank every TA especially our TA Andrey and Professor Hendry for helping us. Supporting us when two of our members dropped the class.
+
+#### Appendix 1: Data Dictionary
+
+#### Appendix 2: Reflections
+
+#### Appendix 3: Use of Envisioning Cards
 
 
