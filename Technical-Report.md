@@ -51,7 +51,7 @@ Autumn 2019<br>
 We want to thank every TA especially our TA Andrey and Professor Hendry for helping us. Supporting us when two of our members dropped the class.
 
 #### References
-[1] naomi
+[1] naomi <br>
 [2] Carmen Best. "Bias/Hate Crime Data" Seattle Police Department, 2018. http://www.seattle.gov/police/information-and-data/bias-crime-unit/bias-crime-dashboard
 #### Appendix 1: Data Dictionary
 
