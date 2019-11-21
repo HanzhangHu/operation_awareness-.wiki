@@ -64,7 +64,7 @@ We want to thank every TA especially our TA Andrey and Professor Hendry for help
 |||||
 #### Appendix 2: Reflections
 `Nyamsuren Delger` - I personally found that finding the right datasets was challenging but the hardest part was to answer our questions based on the dayasets we had found. Depending on the data we have the questions changed in order to get more meaningful or interesting highlights. Lastly, having supportive, understanding and diligent team member is the best. 
-`Hanzhang Hu` - 
+`Hanzhang Hu` - I worked on the data set of hate crimes in Seattle. I'm satisfied that I made an interactive bar chart to show the types of hate crimes in each month of 2018, and I also made a text to state the whole number of incidents that happened in 2018 and each month. What frustrating me is that I could not use the ggplot() really well. I had problems with creating the bar chart, and I wish I could make the bar chart more detailed in the final project. I found that the hate crimes about the race had the highest frequency in the whole year and each month. In the future,  I'm going to work on the locations of each hate crime incident and find which location has the highest frequency for hate crimes. This project really let me think the R is related with real data set, and each data set has its won meaning. When I use R to process the data set, I really want to find out some results related to my questions, and I also think about how can I use the data sets to find useful results in reality. 
 
 #### Appendix 3: Use of Envisioning Cards
 
