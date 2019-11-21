@@ -49,8 +49,13 @@ Autumn 2019<br>
 We want to thank every TA especially our TA Andrey and Professor Hendry for helping us. Supporting us when two of our members dropped the class.
 
 #### Appendix 1: Data Dictionary
-/***
-|_Variable name_|_Description_|_Data type_|_Measurement type_|
+
+| Variable name | Description | Data type | Measurement type |
+| --- | --- | --- | --- |
+| `state` | The names of the fifty states | Categorical | US |
+| `average_hatecrimes_per_100K_fbi` | Average of hate crime from 2010 to 2015 | Continuous | Economics or Survey Research |
+| `share_voters_voted_trump` | The percentage of voters voted for Trump in each state | Discrete | Economics |
+| `median_household_income` | The median of average income in each state | Numeric | Economics or Survey Research |
 #### Appendix 2: Reflections
 
 #### Appendix 3: Use of Envisioning Cards
