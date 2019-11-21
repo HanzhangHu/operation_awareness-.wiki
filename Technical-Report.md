@@ -59,6 +59,8 @@ We want to thank every TA especially our TA Andrey and Professor Hendry for help
 | `share_voters_voted_trump` | The percentage of voters voted for Trump in each state | Discrete | Economics |
 | `median_household_income` | The median of average income in each state | Numeric | Economics or Survey Research |
 #### Appendix 2: Reflections
+`Nyamsuren Delger` - I personally found that finding the right datasets was challenging but the hardest part was to answer our questions based on the dayasets we had found. Depending on the data we have the questions changed in order to get more meaningful or interesting highlights. Lastly, having supportive, understanding and diligent team member is the best. 
+
 
 #### Appendix 3: Use of Envisioning Cards
 
