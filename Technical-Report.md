@@ -19,10 +19,25 @@ Autumn 2019<br>
 >Hate crime is characterized by violent actions that are bias-motivated including but not limited to one’s race, gender, sexual orientation, political belief, disability, or religion (FBI). There is strong evidence suggesting that many police departments do not report bias-motivated crimes to the FBI and therefore statistically, it creates the illusion that a small number of hate crimes had been committed. The impact of hate-crime on victims and the victim’s family is devastating. It disrupts their psychological well-being and creates distress, also sends a message that these people are unwelcome and unsafe in the community (Noelle, 2002).  
   
 &emsp;&emsp;**1.4 *How will it be addressed?***  
->With our project, we hope to use our data visualizations and statistics we collected to highlight the disparities in underreported hate crime to reported hate crime in major cities. Using our visualizations, we can pinpoint areas where underreporting is occurring and place focus on improving reporting there to decrease the gap in underreporting. By doing so we can help ensure that reports being made to police are being accounted for in the FBI reports, as well as help take measures to decrease overall hate crime from occurring in these areas.
+>With our project, we hope to use our data visualizations and statistics we collected to highlight the average hate crime rate in each state with their possible underlying reasons. Using our visualizations, we can pinpoint what type or category of hate crime is happening the most in Seattle area. Also which city/region in Seattle has the highest hate crime rate? 
 
 ### 2.0 Research questions
+1) 
+2) Examine if there is correlation between average crime rate and Trump voters, average crime rate and average income by each state?  
 ### 3.0 The data sets
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+
 ### 4.0 Information Visualizations  
 ### 5.0 Technical description of Shiny application 
+1) The data sets were loaded using _read.csv_ function. 
+2) The following libraries were used for P2 _ggplot2_, _shiny_, _leaflet_ and _dplyr_.
+3) We have our server.R ui.R in a file called 'HateCrime', and all the datasets in a file 'data'. We also created '.gitignore' file to hide all the useless files.   
+4) Using the hate_crimes.csv file, we wanted to know if hate crime rate in each state is related to how many percent voted for the President Trump? Also, we would like to see whether the average amount of income is related to average hate crime. 
+
 ### 6.0 Conclusion
