@@ -41,3 +41,11 @@ Autumn 2019<br>
 4) Using the hate_crimes.csv file, we wanted to know if hate crime rate in each state is related to how many percent voted for the President Trump? Also, we would like to see whether the average amount of income is related to average hate crime. 
 
 ### 6.0 Conclusion
+1)  The strength is we were lucky to work on the data would answer our questions. The source of the data is legitimate is also one strength. 
+2) It was actually shocking that Seattle was one of the city that has the highest hate crime rate. 
+3) If there is datasets on works that has been done to reduce average hate crime. It would be essential to evaluate the effectiveness of the works. If so implement that certain work/program in different location where the highest rate of crime is occurring. 
+
+#### Acknowledgements 
+We want to thank every TA and Profesor Hendry for helping us.
+
+
